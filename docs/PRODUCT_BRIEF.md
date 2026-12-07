@@ -14,9 +14,11 @@ The current app is a personal browser prototype, not a shared team workspace. It
 
 ## Current experience
 
-1. **Fraud triage:** a local-only, explainable scan for six common language patterns, paired with independent verification guidance.
-2. **SMB protection:** an eight-control checklist with on-device progress.
-3. **AI assurance:** a six-dimension review with notes, a local draft, and a JSON export.
+1. **Fraud intelligence:** a local API applies explainable language and URL structure rules, paired with independent verification guidance.
+2. **Media intelligence:** a bounded local API validates supported media signatures and reads limited metadata; forensic model output remains unavailable until a real provider exists.
+3. **SMB security:** a nine-control checklist with on-device progress and an assessment export.
+4. **AI safety auditor:** an eight-dimension human-led assessment with severity, notes, mitigation prompts, a local draft, and JSON export.
+5. **Dashboard:** actual browser-local workflow counts, score distribution, recent rule-score trend, assessment progress, recent activity, and local API status.
 
 ## Product principles
 
@@ -28,10 +30,10 @@ The current app is a personal browser prototype, not a shared team workspace. It
 
 ## Boundaries and risks
 
-- Keyword heuristics can miss attacks and flag benign messages. A clean result is not evidence of authenticity.
+- Rule-based text and URL heuristics can miss attacks and flag benign messages. A clean result is not evidence of authenticity.
 - Text analysis cannot inspect image, audio, or video artifacts and cannot prove who sent a message.
 - A checklist can create false confidence if it is treated as a full assessment or if controls are marked without evidence.
-- Browser-local drafts are not encrypted by this application and are available to anyone who can use the same browser profile.
+- Browser-local drafts and dashboard aggregates are not encrypted by this application and are available to anyone who can use the same browser profile.
 - AI review prompts are not a legal compliance mapping, model evaluation, certification, or substitute for affected-user input.
 
 ## Responsible next steps
@@ -49,4 +51,3 @@ The current app is a personal browser prototype, not a shared team workspace. It
 - Small teams can turn a checklist gap into an owned action without mistaking completion for certification.
 - AI reviewers can document scope, unresolved questions, evidence, and accountable owners in an exportable record.
 - Users understand what data stays in the browser and what the prototype cannot decide.
-

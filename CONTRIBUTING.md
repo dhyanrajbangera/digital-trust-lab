@@ -16,5 +16,4 @@ Describe the user problem, the change, and any privacy or security trade-offs. F
 
 ## Local development
 
-Open `index.html` directly or run `python -m http.server 8000` from the repository root. The app has no build step. Before submitting, review your changes in a current desktop browser and a narrow mobile viewport, and inspect the browser console for errors.
-
+Follow the setup steps in `README.md`, then run `python run.py` from the repository root. The FastAPI service serves the frontend and API from the same origin. Run `python -m pytest` and `node --check frontend/app.js` before submitting. Before release, review the interface in current desktop and narrow mobile browsers, test keyboard navigation, and inspect the browser console for errors.
